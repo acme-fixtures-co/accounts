@@ -5,7 +5,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc -p .",
+    "build": "node w3def.js",
     "generate-test-fixtures": "tsx test/fixtures/generate.ts",
     "test": "tsx node_modules/mocha/bin/mocha.js"
   },
